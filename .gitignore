@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+google-credentials.json
+contactos.txt
+.DS_Store

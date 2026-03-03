@@ -1,0 +1,22 @@
+{
+  "name": "antigravitymiprimerproyecto",
+  "version": "1.0.0",
+  "description": "Mi primer proyecto web en Antigravity",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/index.js",
+    "dev": "tsc -w"
+  },
+  "keywords": [],
+  "author": "Albert Jaramillo",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "googleapis": "^171.4.0"
+  }
+}
